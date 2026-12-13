@@ -1,0 +1,6 @@
+{
+  "name": "ClearLedger",
+  "description": "MERN stack project, deliverable, and invoice workspace for independent consultants and small studios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
